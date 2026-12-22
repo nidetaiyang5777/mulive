@@ -8,7 +8,7 @@ App 设置页「订阅地址」填任意一个：
 
 | 用途 | 地址 |
 |---|---|
-| 全量（推荐，走 jsDelivr CDN） | `https://cdn.jsdelivr.net/gh/nidetaiyang5777/mulive@main/out/iptv.txt` |
+| 全量（推荐，走 jsDelivr CDN） | `https://testingcf.jsdelivr.net/gh/nidetaiyang5777/mulive@main/out/iptv.txt` |
 | 全量（GitHub 原始） | `https://raw.githubusercontent.com/nidetaiyang5777/mulive/main/out/iptv.txt` |
 | 精简（央视+卫视+体育+港澳台+海外） | `https://cdn.jsdelivr.net/gh/nidetaiyang5777/mulive@main/out/iptv-lite.txt` |
 | 标准 m3u（给别的播放器用） | `https://cdn.jsdelivr.net/gh/nidetaiyang5777/mulive@main/out/iptv.m3u` |
@@ -27,3 +27,4 @@ GitHub 机房在境外，国内源大量会被地域限制/运营商策略误判
 ## 手动触发
 
 仓库 Actions → update-sources → Run workflow。
+
