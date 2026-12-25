@@ -1,4 +1,4 @@
-# MU 直播 精简源  更新 2026-12-25 07:36
+# MU 直播 精简源  更新 2026-12-26 07:28
 
 央视频道
 CCTV+ 1,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
